@@ -1,4 +1,4 @@
-# -------------------    BIENVENIDOS -------------------------
+#                       BIENVENIDOS                         
 
 ### Este portal tiene como propósito la publicación y divulgación de la forma y uso de los diferentes componentes de software desarrollados por la compañía para apoyar los diferentes procesos de la gestión catastral 
 
