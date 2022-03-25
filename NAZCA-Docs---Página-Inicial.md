@@ -12,6 +12,8 @@ La solución de captura en campo comprende una plataforma en un esquema desconec
 Para el uso y apropiación de la herramienta de levantamiento de información en campo, se tienen contemplados varios pasos que son ejecutados por diferentes roles para la obtención del producto final el cuál es la información actualizada que fue remitida a campo
 
 ### 1. Etapa de generacion de los archivos en el modelo de Captura de informacion en campo
+
+
     
     1.1 Cargue del modelo de levantamiento al modelo de gestión
 
@@ -25,3 +27,7 @@ Para el uso y apropiación de la herramienta de levantamiento de información en
 
 ## Herramienta para la gestion catastral del territorio
 ## Proceso de Actualizacion Catastral
+
+
+***
+
