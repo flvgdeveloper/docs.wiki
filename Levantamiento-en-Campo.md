@@ -6,8 +6,8 @@ Para el uso y apropiación de la herramienta de levantamiento de información en
 
 ### 1. Etapa de generacion de los archivos en el modelo de Captura de informacion en campo   
 ####    1.1 Cargue del modelo de levantamiento al modelo de gestión
-####
-####
+####    1.2
+####    1.3
 ### 2. Paso 2.
 ### 3. Paso 3. Cargue y generacion de los Archivos XTF a los coordinadores de campo
 
