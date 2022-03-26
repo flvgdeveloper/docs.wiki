@@ -10,7 +10,7 @@ Este portal tiene como propósito la publicación y divulgación de la forma y u
 La solución de captura en campo comprende una plataforma en un esquema desconectado que no depende de conectividad a la red para levantamiento de la información en campo, sin embargo la plataforma también permitiría cargar los datos y las plantillas de registro la información tanto gráfica como alfanumérica en un entorno desconectado utilizando la herramienta de escritorio QGIS.
 
 Para el uso y apropiación de la herramienta de levantamiento de información en campo, se tienen contemplados varios pasos que son ejecutados por diferentes roles para la obtención del producto final el cuál es la información actualizada que fue remitida a campo. Para conocer las funcionalidades 
-asociadas a este componente Haga click 
+asociadas a este componente Haga click [AQUI](https://github.com/flvgdeveloper/docs/wiki/Levantamiento-en-Campo)
 
 ### 1. Etapa de generacion de los archivos en el modelo de Captura de informacion en campo
 
